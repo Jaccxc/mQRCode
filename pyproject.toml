@@ -1,0 +1,19 @@
+[project]
+name = "mqrcode"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Jacc Peng",email = "tw9876502@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<4.0"
+dependencies = [
+    "numpy (>=2.4.1,<3.0.0)",
+    "qrcode[pil] (>=8.2,<9.0)",
+    "rich (>=14.2.0,<15.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
